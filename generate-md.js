@@ -1,7 +1,7 @@
 const fs = require('fs');
 const salida = './RV1960 en md'
 
-const books = require('./src/biblia/_index.json');
+const books = require('./dist/biblia/_index.json');
 
 fs.readdir('./dist/biblia', (err, data)=>{
     
